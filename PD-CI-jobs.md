@@ -1,3 +1,3 @@
 CI jobs for [tikv/pd](https://github.com/tikv/pd) repo
 
-> WIP
+## [release-6.5 branch](https://github.com/PingCAP-QE/ci/blob/main/jobs/tikv/pd/release-6.5/README.md)
