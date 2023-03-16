@@ -1,8 +1,8 @@
 ## CI jobs for `pingcap/tidb`
 
-### [release-6.5](https://github.com/PingCAP-QE/ci/blob/main/jobs/pingcap/tidb/release-6.5/README.md)
+### [release-6.5 branch](https://github.com/PingCAP-QE/ci/blob/main/jobs/pingcap/tidb/release-6.5/README.md)
 
-### Trunk branch
+### master branch
 
 | Job name                       | Description                                                       | Run after merged | CI script                             | Core Instructions to run locally                                                                                                                                                                                                       | Can be run locally by contributors | Trigger comment in pull request |
 | ------------------------------ | ----------------------------------------------------------------- | ---------------- | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | ------------------------------- |
