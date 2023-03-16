@@ -1,4 +1,4 @@
-CI jobs for `pingcap/tidb`
+> CI jobs for `pingcap/tidb`
 
 ### [release-6.5 branch](https://github.com/PingCAP-QE/ci/blob/main/jobs/pingcap/tidb/release-6.5/README.md)
 
