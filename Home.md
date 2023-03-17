@@ -1,1 +1,1 @@
-Welcome to the ci wiki!
+Welcome to the PingCAP's CI wiki!
