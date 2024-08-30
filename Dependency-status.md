@@ -1,0 +1,2 @@
+- tikv/tikv: https://deps.rs/repo/github/tikv/tikv/status.svg
+- tikv/rust-rocksdb: https://deps.rs/repo/github/tikv/rust-rocksdb/status.svg
