@@ -36,3 +36,7 @@ CI Jobs for each repository.
 
 # CI jobs information of [pingcap/tiflash](https://github.com/pingcap/tiflash) repo.
 > WIP
+
+# CI jobs of [pingcap/tiflow](https://github.com/pingcap/tiflow) repo.
+
+> WIP
