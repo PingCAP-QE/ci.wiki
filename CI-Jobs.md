@@ -1,13 +1,11 @@
 CI Jobs for each repository.
 
-
-
-# CI jobs for [tikv/pd](https://github.com/tikv/pd) repo
+# [tikv/pd](https://github.com/tikv/pd) repo
 
 ## [master branch](https://github.com/PingCAP-QE/ci/blob/main/jobs/tikv/pd/latest/README.md)
 ## [release-6.5 branch](https://github.com/PingCAP-QE/ci/blob/main/jobs/tikv/pd/release-6.5/README.md)
 
-# CI jobs for [pingcap/tidb](https://github.com/pingcap/tidb) repo
+# [pingcap/tidb](https://github.com/pingcap/tidb) repo
 
 ## [release-6.5 branch](https://github.com/PingCAP-QE/ci/blob/main/jobs/pingcap/tidb/release-6.5/README.md)
 
@@ -34,14 +32,14 @@ CI Jobs for each repository.
 | merged_tiflash_test            | Integration test with TiFlash module.                             | yes              | merged_tiflash_test.groovy            | Docker build with tidb [dockefile](https://raw.githubusercontent.com/PingCAP-QE/artifacts/main/dockerfiles/tidb.Dockerfile), then test with script in `pingcap/tiflash` repo: `tests/docker/run.sh`                                    | yes                                | N/A                             |
 | merged_unit_test               | Unit tests                                                        | yes              | merged_unit_test.groovy               | run `./build/jenkins_unit_test`.sh                                                                                                                                                                                                     | yes                                | N/A                             |
 
-# CI jobs information of [pingcap/tiflash](https://github.com/pingcap/tiflash) repo.
+# [pingcap/tiflash](https://github.com/pingcap/tiflash) repo.
 > WIP
 
-# CI jobs of [pingcap/tiflow](https://github.com/pingcap/tiflow) repo.
+# [pingcap/tiflow](https://github.com/pingcap/tiflow) repo.
 
 > WIP
 
-# CI jobs of [tikv/tikv](https://github.com/tikv/tikv) repo
+# [tikv/tikv](https://github.com/tikv/tikv) repo
 
 ## master branch `WIP`
 ## [release-6.5 branch](https://github.com/PingCAP-QE/ci/blob/main/jobs/tikv/tikv/release-6.5/README.md)
