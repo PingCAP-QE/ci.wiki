@@ -2,4 +2,4 @@
 - [tikv/tikv](https://github.com/tikv/tikv/issues/17402)
 - [pingcap/tidb](https://github.com/pingcap/tidb/issues?q=is%3Aissue+is%3Aopen+label%3Acomponent%2Ftest)
 - [pingcap/tiflow](https://github.com/pingcap/tiflow/issues?q=is%3Aissue+flaky+label%3Acomponent%2Ftest+is%3Aopen)
-- [pingcap/tiflash] wip
+- [pingcap/tiflash](https://github.com/pingcap/tiflash/issues?q=is%3Aissue+is%3Aopen+unstable)
