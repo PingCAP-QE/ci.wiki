@@ -1,5 +1,5 @@
 - [tikv/pd](https://github.com/tikv/pd/issues?page=1&q=is%3Aopen+is%3Aissue+label%3Atype%2Fci)
 - [tikv/tikv](https://github.com/tikv/tikv/issues/17402)
 - [pingcap/tidb](https://github.com/pingcap/tidb/issues?q=is%3Aissue+flaky+is%3Aopen)
-- [pingcap/tiflow] wip
+- [pingcap/tiflow](https://github.com/pingcap/tiflow/issues?q=is%3Aissue+flaky+label%3Acomponent%2Ftest+is%3Aopen)
 - [pingcap/tiflash] wip
